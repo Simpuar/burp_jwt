@@ -1,0 +1,19 @@
+# Build (jar is produced under dist/ by default)
+out/
+dist/
+*.class
+MANIFEST.MF
+jwt-harvester*.jar
+
+# Montoya API (downloaded by build.sh / CI)
+libs/*.jar
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+*.swp
+
+# Tooling
+.mypy_cache/
+__pycache__/
